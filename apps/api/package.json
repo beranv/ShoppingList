@@ -2,6 +2,13 @@
   "name": "@app/api",
   "private": true,
   "scripts": {
-    "dev": "node src/server.ts"
+    "dev": "tsx watch src/server.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "fastify": "^5.7.2"
   }
 }
